@@ -1,2 +1,2 @@
 # Sickle-Cell-Detection-2026
-Computer Vision Project
+This project implements an end-to-end computer vision pipeline for detecting and classifying sickle cells in microscope blood smear images using a YOLO-based object detection model. The workflow includes data annotation using Label Studio, dataset preparation and resizing with FFmpeg, model training using a pre-trained YOLO architecture, and evaluation using validation metrics. The trained model is then used to perform inference on unseen test images, producing bounding box predictions for sickle and normal red blood cells.
